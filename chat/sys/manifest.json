@@ -1,9 +1,0 @@
-{
-  "name": "SHED — Время звонков",
-  "short_name": "Schedule",
-  "start_url": "/",
-  "display": "standalone",
-  "background_color": "#000000",
-  "theme_color": "#3f66e9",
-  "icons": []
-}
